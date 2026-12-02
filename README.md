@@ -1,58 +1,20 @@
-MID 216620000000557281940
-Client ID2025112748479865875951
-Region
-Region ID
-216650000000904391943
+Estos son los datos nuevos
+Modelo QR rutpay batch 3
+Merchant ID: 216620000000541806652
+Client ID:  2026031046726854030042
+Comercio id:   166142171199
+           Region RUT: 16.614.217-2 
+Sucursal id:   166142171199
+Cuenta: cta rut 16614217
  
-Region External Business ID
-1002
+Modelo QR rutpay batch 2
+Merchant ID: 216620000000541805644
+        Client ID:  2026031005881602319619
+Comercio id:   128120035889
+Rut: 12.812.003-3
+Sucursal id:   128120035544   
+Cuenta: Cuenta Corriente 00006530036 
  
-Region Name
-Prueba PQR18 2 Shop CCT
- 
-Region RUT
-17.517.031-6
- 
-Shop Prueba PQR20 2 Shop CCT
-Shop ID
-216660000000905537945
- 
-Shop External Business ID
-1002
-
---------------------------
-
-Shop ID
-216660000000905538940
-Shop External Business ID
-1003
-
- 
--------------------------
-MID 216620000000901058532
-Client ID2026111995609575770273
- 
-Region
-Region ID
-216650000000899780537
- 
-Region External Business ID
-1001
- 
-Region Name
-Prueba PQR18 Shop CCT
- 
-Region RUT
-17.517.031-6
- 
-Shop ID
-216660000000901060533
- 
-Shop External Business ID
-1001
- 
-Shop Name
-Prueba PQR20 Shop CCT
  
  
  
