@@ -11,3 +11,4 @@ Compra Aqui Rutpay abono en linea preferencial
 • Merchant ID: 216620000005994353630
 (TEMAS CONTABLES / OPERACIONALES | ACCESO SFTP)
 
+RFC 10459
